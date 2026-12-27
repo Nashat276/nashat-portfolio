@@ -62,7 +62,7 @@ var count=document.querySelector('[data-site-search-count]');
 var ar=document.documentElement.lang==='ar';
 var base=ar?'../':'';
 var items=[
- ['Wing Loading Calculator','تحميل الجناح','Calculator','tools/wing-loading/index.html','wing load mass area stall'],
+ ['Wing Loading Calculator','تحميل الجناح','Calculator','tools/wing-loading/index.html','wing load mass area stall تحميل جناح حمولة جناح'],
  ['Lift Estimator','تقدير الرفع','Calculator','tools/lift/index.html','lift speed wing cl'],
  ['Reynolds Number Calculator','عدد رينولدز','Calculator','tools/reynolds/index.html','reynolds flow laminar turbulent'],
  ['Pressure Converter','محول الضغط','Converter','tools/pressure/index.html','pressure psi bar atm kpa'],
