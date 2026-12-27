@@ -48,5 +48,11 @@
         }
       ]
     }
+  ],
+  "rewrites": [
+    {
+      "source": "/assets/og.png",
+      "destination": "/api/og"
+    }
   ]
 }
